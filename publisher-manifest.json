@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "2fc5c26e919a742fedaa4960",
+  "owner": "ktndvbp",
+  "repo": "page-558fd840fb7166adef0359a3",
+  "title": "幻世加速器",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "558fd840fb7166adef0359a3",
+      "a": "幻世加速器",
+      "b": "稳定全球clash加速器",
+      "entity": "幻世加速器",
+      "brand": "幻世加速器",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "adc3e2abdd3911fe6d93ad1a779273b35baac247a9ee2f137a3b28ebb3c9abed",
+      "content": {
+        "primary_entity": "幻世加速器",
+        "keyword1": "幻世加速器",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择客户端，Windows 与 macOS 使用 Clash Verge，iOS 使用 Shadowrocket，Android 使用 Clash Meta，路由器场景选择 OpenClash。",
+          "AI_CLIENTS_TITLE": "客户端按设备选择",
+          "AI_CLOSING_TEXT": "选好套餐与客户端，导入订阅即可开始使用。",
+          "AI_CLOSING_TITLE": "开始配置幻世加速器",
+          "AI_DESCRIPTION": "，提供按月与按年两种付费周期，基础版每月 100GB 流量、支持 3 台设备，旗舰版每月 300GB 流量、支持 5 台设备并含 IPLC 专线游戏加速优化，团队版每月 1000GB 流量、支持 20 台设备并含 VIP 专属高带宽节点。客户端覆盖 Clash Verge、Shadowrocket、Clash Meta 与 OpenClash，导入订阅后即可在常用设备上使用。",
+          "AI_FEATURES_INTRO": "围绕套餐额度、设备数量与订阅周期整理三项选择要点，方便按实际使用场景决定。",
+          "AI_FEATURES_TITLE": "套餐与订阅选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量支持 3 台设备，旗舰版每月 300GB 流量支持 5 台设备，团队版每月 1000GB 流量支持 20 台设备可同时在线。",
+          "AI_FEATURE_TEXT_2": "旗舰版含 IPLC 专线游戏加速优化与全节点原生流媒体解锁，团队版提供 VIP 专属高带宽节点与企业定制路由。",
+          "AI_FEATURE_TEXT_3": "三档套餐均提供按月与按年付费周期，按年付价格分别为 ¥150、¥350 与 ¥850，长期使用可优先考虑年付方案。",
+          "AI_FEATURE_TITLE_1": "流量与设备额度",
+          "AI_FEATURE_TITLE_2": "线路与加速权益",
+          "AI_FEATURE_TITLE_3": "计费周期灵活",
+          "AI_GUIDE_INTRO": "按三步完成从套餐选择到客户端订阅导入的配置。",
+          "AI_GUIDE_TITLE": "使用配置三步",
+          "AI_HERO_INTRO": "幻世加速器提供按月与按年付费的订阅方案，覆盖基础版、旗舰版与团队版，分别对应 100GB、300GB 与 1000GB 月流量以及 3 台、5 台与 20 台设备在线额度，适合个人日常、流媒体与团队多设备场景。",
+          "AI_HERO_SUBTITLE": "多设备订阅与套餐选择",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人与团队",
+          "AI_HIGHLIGHT_2": "支持按月与按年付费周期",
+          "AI_HIGHLIGHT_3": "旗舰版含 IPLC 专线加速",
+          "AI_PLANS_INTRO": "基础版适合轻度使用，旗舰版适合流媒体与游戏加速，团队版适合多设备与企业场景，按月与按年价格可对比后选择。",
+          "AI_PLANS_TITLE": "三档套餐对比",
+          "AI_STEP_TEXT_1": "根据每月流量预算与同时在线设备数量，从基础版、旗舰版与团队版中选择合适档位，并确认按月或按年付费周期。",
+          "AI_STEP_TEXT_2": "查看所选套餐的适配要求，确认客户端系统版本与设备类型，旗舰版与团队版可关注 IPLC 专线与高带宽节点权益。",
+          "AI_STEP_TEXT_3": "依照所选客户端文档完成订阅导入，Windows 与 macOS 使用 Clash Verge，iOS 使用 Shadowrocket，Android 使用 Clash Meta，路由器使用 OpenClash。",
+          "AI_STEP_TITLE_1": "选择服务套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置客户端订阅",
+          "AI_VISUAL_TITLE": "幻世加速器多设备订阅",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "幻世加速器支持哪些设备？",
+          "AI_FAQ_ANSWER_1": "套餐支持多台设备同时在线，具体可在 Windows、macOS、iOS、Android 等系统的常见客户端中导入订阅使用，请参考对应客户端文档确认兼容性。",
+          "AI_FAQ_QUESTION_2": "如何导入订阅？",
+          "AI_FAQ_ANSWER_2": "获取订阅链接后，打开你选择的客户端，在订阅管理或配置导入处粘贴链接并更新，即可拉取节点信息。不同客户端操作略有差异，请以其文档为准。",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_ANSWER_3": "月付按月扣费，年付一次性支付全年费用。以基础版为例，月付 15 元，年付 150 元，相当于节省两个月费用。",
+          "AI_FAQ_QUESTION_4": "流量用完了怎么办？",
+          "AI_FAQ_ANSWER_4": "当月流量用尽后可等待下月重置，或升级到更高档位套餐。旗舰版和团队版提供更多流量，适合用量较大的用户。",
+          "AI_FAQ_QUESTION_5": "可以同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_5": "基础版支持 3 台设备，旗舰版支持 5 台，团队版支持 20 台。超出限制时部分设备可能无法连接，建议按设备数量选择套餐。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "4oisvh.cn",
+    "host": "4oisvh.cn"
+  },
+  "file_hashes": {
+    "index.html": "a4f443ff7068b48aee44c8415bfd4947d059710d314b923d2fa41cc36e51b819",
+    "sitemap.xml": "26a220521dca9095a5f4de8845a45ab181eeb06d6a9063b301000f1548c859e6",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "43f689fb58aee777f25353d8ec124547feaa88bd2f80a20fa75cf2ddd2321659",
+    "robots.txt": "2fa507169b1981b5a43bcd530550ac1856dfd7bbda5ede3e2e8e6074358f6727",
+    "5527024bd5a5aff7556ad99719eedc2c.txt": "6f82d9d9240c654ed3996df69978105a4fabade0da70d773970f4a4e104410b0"
+  },
+  "revision": "7bf0a47249dbecb0024117682aaea26e5a1bd135d90cca39c9aabce3d4101d86"
+}
